@@ -198,8 +198,12 @@
 <b>AdminDB</b>
 <table>
   <tr>
-    <th>Creates a new admin with an email in the Firebase Firestore database</th>
-    <th>AdminDBConnector</th>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Creates a new admin with an email in the Firebase Firestore database</td>
+    <td>AdminDBConnector</td>
   </tr>
   <tr>
     <td>Update the value of the admin stored in Firebase Firestore database</td>
