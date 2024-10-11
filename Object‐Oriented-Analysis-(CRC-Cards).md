@@ -350,7 +350,11 @@
   </tr>
   <tr>
     <td>Send the FacilityList to FacilityStorageActivity to be displayed</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>Send a Facility in FacilityList to FacilityActivity to be displayed</td>
+    <td></td>
   </tr>
   <tr>
     <td>Tell the FacilityDB about changes made in FacilityActivity</td>
