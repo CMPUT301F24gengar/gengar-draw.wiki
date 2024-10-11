@@ -1,3 +1,5 @@
+# User
+
 <b>UserActivity</b>
 <table>
   <tr>
@@ -186,6 +188,9 @@
   </tr>
 </table>
 
+
+# Admin
+
 <b>AdminDB</b>
 <table>
   <tr>
@@ -229,6 +234,9 @@
     <td>User</td>
   </tr>
 </table>
+
+
+# Facility
 
 <b>FacilityActivity</b>
 <table>
@@ -409,6 +417,9 @@
     <td></td>
   </tr>
 </table>
+
+
+# Event
 
 <b>EventActivity</b>
 <table>
@@ -649,6 +660,9 @@
     <td></td>
   </tr>
 </table>
+
+
+# EntrantJoinEvent
 
 <b>EntrantJoinEventActivity</b>
 <table>
