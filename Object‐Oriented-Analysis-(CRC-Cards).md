@@ -60,7 +60,11 @@
   </tr>
   <tr>
     <td>Allow the admin user to select a user and go to UserActivity</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>Get the UserList (from UserStorageController)</td>
+    <td></td>
   </tr>
 </table>
 
