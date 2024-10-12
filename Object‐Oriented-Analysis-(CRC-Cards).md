@@ -745,16 +745,36 @@
     <th>Collaborators</th>
   </tr>
   <tr>
-    <td>Allow organizers to set and enforce capacity limits for events (e.g., maximum entrants)</td>
+    <td>Enforce capacity limits for events and manage overflow via the waiting list</td>
     <td>EventStorageController</td>
   </tr>
   <tr>
-    <td>Block new entrants from joining the waiting list once the event’s capacity is reached</td>
-    <td>EntrantJoinEventController</td>
+    <td>Block new entrants from joining once the event is full and reopen the waiting list if spaces become available</td>
+    <td>EntrantFlowController</td>
   </tr>
   <tr>
-    <td>Reopen the waiting list if capacity becomes available (e.g., entrants leave or cancel)</td>
-    <td>EventDB</td>
+    <td>Track and update the current number of participants</td>
+    <td>EventFlowManager</td>
+  </tr>
+</table>
+
+<b>EventFlowManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Manage the event lifecycle, from creation to participant selection</td>
+    <td>EventStorageController</td>
+  </tr>
+  <tr>
+    <td>Enforce event capacity limits and registration deadlines</td>
+    <td>CapacityManager</td>
+  </tr>
+  <tr>
+    <td>Handle participant cancellations and resampling of waiting list entrants</td>
+    <td>EntrantFlowController</td>
   </tr>
 </table>
 
@@ -937,5 +957,25 @@
   <tr>
     <td>Handle updates to the waiting list based on the event’s resampling process</td>
     <td>EntrantJoinEventDB</td>
+  </tr>
+</table>
+
+<b>EntrantFlowController<b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Manage entrant registration and participation in events</td>
+    <td>EventFlowManager</td>
+  </tr>
+  <tr>
+    <td>Handle waiting list management and re-sampling when participants decline</td>
+    <td>CapacityManager</td>
+  </tr>
+  <tr>
+    <td>Track entrant status throughout the event lifecycle</td>
+    <td>UserManagementController</td>
   </tr>
 </table>
