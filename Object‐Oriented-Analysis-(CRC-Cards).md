@@ -267,6 +267,26 @@
   </tr>
 </table>
 
+<b>AdminFacilitiesManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Allow administrators to browse and remove facilities that violate app policies</td>
+    <td>FacilityStorageController</td>
+  </tr>
+  <tr>
+    <td>Remove facilities and related data (e.g., events organized by the facility) if necessary</td>
+    <td>FacilityDB</td>
+  </tr>
+  <tr>
+    <td>Provide an interface for the admin to manage facility information</td>
+    <td>AdminDB</td>
+  </tr>
+</table>
+
 
 
 # Facility
