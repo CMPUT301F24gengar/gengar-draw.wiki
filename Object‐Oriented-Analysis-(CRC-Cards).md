@@ -241,6 +241,10 @@
     <td>Keeps the email of the admin</td>
     <td>User</td>
   </tr>
+  <tr>
+    <td>Keeps the password of the admin</td>
+    <td></td>
+  </tr>
 </table>
 
 
