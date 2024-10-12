@@ -820,7 +820,7 @@
   </tr>
   <tr>
     <td>Keeps the entrant's email who is signing up for the event</td>
-    <td>Entrant</td>
+    <td>User</td>
   </tr>
   <tr>
     <td>Keeps the event title of the event sign up</td>
