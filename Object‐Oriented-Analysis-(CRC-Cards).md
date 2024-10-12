@@ -202,7 +202,7 @@
     <th>Collaborators</th>
   </tr>
   <tr>
-    <td>Creates a new admin with an email in the Firebase Firestore database</td>
+    <td>Creates a new admin with an email and a password in the Firebase Firestore database</td>
     <td>AdminDBConnector</td>
   </tr>
   <tr>
