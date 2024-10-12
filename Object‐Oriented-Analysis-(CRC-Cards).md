@@ -718,6 +718,25 @@
   </tr>
 </table>
 
+<b>CapacityManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Allow organizers to set and enforce capacity limits for events (e.g., maximum entrants)</td>
+    <td>EventStorageController</td>
+  </tr>
+  <tr>
+    <td>Block new entrants from joining the waiting list once the event’s capacity is reached</td>
+    <td>EntrantJoinEventController</td>
+  </tr>
+  <tr>
+    <td>Reopen the waiting list if capacity becomes available (e.g., entrants leave or cancel)</td>
+    <td>EventDB</td>
+  </tr>
+</table>
 
 # EntrantJoinEvent
 
