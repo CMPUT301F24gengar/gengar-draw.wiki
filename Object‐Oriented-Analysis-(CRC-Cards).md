@@ -775,25 +775,6 @@
   </tr>
 </table>
 
-<b>EventPosterManager</b>
-<table>
-  <tr>
-    <th>Responsibilities</th>
-    <th>Collaborators</th>
-  </tr>
-  <tr>
-    <td>Allow organizers to upload, update, and remove event posters for events</td>
-    <td>EventStorageController</td>
-  </tr>
-  <tr>
-    <td>Display the event poster when entrants view event details</td>
-    <td>EventActivity</td>
-  </tr>
-  <tr>
-    <td>Ensure that the poster image is stored and updated in the database</td>
-    <td>EventDB</td>
-  </tr>
-</table>
 
 <b>CapacityManager</b>
 <table>
