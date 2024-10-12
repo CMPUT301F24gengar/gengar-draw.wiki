@@ -15,7 +15,7 @@
     <td>UserEditActivity</td>
   </tr>
   <tr>
-    <td>Display a button that lets the user edit the user's values in UserEditActivity</td>
+    <td>Display a button that lets the user edit the user's values in User</td>
     <td>User</td>
   </tr>
 </table>
@@ -452,7 +452,7 @@
     <td>EventEditActivity</td>
   </tr>
   <tr>
-    <td>Display a button that lets the user edit this event in EventEditActivity</td>
+    <td>Display a button that lets the user edit this event in Event</td>
     <td>Event</td>
   </tr>
 </table>
