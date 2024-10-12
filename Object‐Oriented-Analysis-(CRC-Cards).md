@@ -192,6 +192,25 @@
   </tr>
 </table>
 
+<b>UserManagementController</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Manage user-related functions like authentication, profile management, and participation in events</td>
+    <td>UserStorageController</td>
+  </tr>
+  <tr>
+    <td>Coordinate user interactions with events (registration, cancellation)</td>
+    <td>EventFlowManager</td>
+  </tr>
+  <tr>
+    <td>Facilitate user data updates and management</td>
+    <td>EntrantFlowController</td>
+  </tr>
+</table>
 
 # Admin
 
@@ -287,7 +306,25 @@
   </tr>
 </table>
 
-
+<b>AdminManagementController</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Oversee admin functions like removing inappropriate users, events, and facilities</td>
+    <td>UserManagementController</td>
+  </tr>
+  <tr>
+    <td>Allow admins to manage facilities, users, and events at a higher level</td>
+    <td>FacilityStorageController</td>
+  </tr>
+  <tr>
+    <td>Provide administrative control over system components for moderation and compliance with policies</td>
+    <td>EventFlowManager</td>
+  </tr>
+</table>
 
 # Facility
 
@@ -472,6 +509,26 @@
   <tr>
     <td>Keeps the facility picture</td>
     <td></td>
+  </tr>
+</table>
+
+<b>FacilityManagementController</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Manage facilities, including their creation, modification, and removal</td>
+    <td>FacilityStorageController</td>
+  </tr>
+  <tr>
+    <td>Coordinate the relationship between facilities and events hosted within them</td>
+    <td>EventFlowManager</td>
+  </tr>
+  <tr>
+    <td>Handle facility-related data storage and retrieval</td>
+    <td>AdminManagementController</td>
   </tr>
 </table>
 
