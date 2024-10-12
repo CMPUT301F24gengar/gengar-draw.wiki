@@ -247,6 +247,27 @@
   </tr>
 </table>
 
+<b>AdminProfileManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Allow administrators to browse and remove profiles that violate app policies</td>
+    <td>UserStorageController</td>
+  </tr>
+  <tr>
+    <td>Remove user profiles and related data (e.g., event participations, profile picture) if necessary</td>
+    <td>UserDB</td>
+  </tr>
+  <tr>
+    <td>Provide administrators with access to view profile details, including contact information</td>
+    <td>AdminDB</td>
+  </tr>
+</table>
+
+
 
 # Facility
 
