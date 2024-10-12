@@ -839,3 +839,23 @@
     <td></td>
   </tr>
 </table>
+
+<b>WaitingListManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Manage the event's waiting list by adding entrants when they join the waiting list</td>
+    <td>EntrantJoinEventController</td>
+  </tr>
+  <tr>
+    <td>Remove entrants when they leave or are selected for the event</td>
+    <td>EventStorageController</td>
+  </tr>
+  <tr>
+    <td>Handle updates to the waiting list based on the event’s resampling process</td>
+    <td>EntrantJoinEventDB</td>
+  </tr>
+</table>
