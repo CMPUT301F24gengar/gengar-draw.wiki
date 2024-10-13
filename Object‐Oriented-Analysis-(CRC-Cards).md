@@ -1,4 +1,5 @@
 # User
+**NOTE: User includes anyone who uses the app (ie. entrants, organizers, admins)
 
 <b>UserActivity</b>
 <table>
