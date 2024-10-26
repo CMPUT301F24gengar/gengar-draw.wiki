@@ -4,4 +4,4 @@
 
 
 # STORYBOARD SEQUENCES
-![Group 2](https://github.com/user-attachments/assets/7f87a0ff-6dc3-429d-b249-4b4997f1086f)
+![Group 2](https://github.com/user-attachments/assets/bad93108-eef5-40a7-974c-79a1b8e8089f)
