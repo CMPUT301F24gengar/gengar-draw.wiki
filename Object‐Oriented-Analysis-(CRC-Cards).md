@@ -358,7 +358,53 @@
   </tr>
 </table>
 
+<b>QRcode</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Keeps the QRcode.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the eventID.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Accesses and edits information via getters and setters.</td>
+    <td></td>
+  </tr>
+</table>
 
+<b>QRcodeManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Creates a QRcode object from a Firestore document snapshot.</td>
+    <td>QRcode</td>
+  </tr>
+  <tr>
+    <td>Adds a new QRcode to the Firestore storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fetches a QRcode by its ID.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Retrieves the QRcode given the eventID of the specific event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Deletes a QRcode object from the Firestore storage.</td>
+    <td></td>
+  </tr>
+</table>
 
 
 
