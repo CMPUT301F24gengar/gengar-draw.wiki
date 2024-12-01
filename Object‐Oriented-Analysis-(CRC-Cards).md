@@ -1039,5 +1039,246 @@
   <tr>
     <td>Handles user interactions with buttons like joining, leaving, and accepting invites</td>
     <td></td>
-  </tr
+  </tr>
+  <tr>
+    <td>Displays messages to the user for actions like joining, leaving, or notification sending.</td>
+    <td></td>
+  </tr>
+</table>
 
+<b>facility_profile</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Manages UI for facility profile creation and update</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Handles location permissions and fetching location</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Opens User Profile fragment</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saves or updates facility information</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Uploads facility pictures to Firebase</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>my_events</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays and manages the user interface.</td>
+    <td>EventAdapter</td>
+  </tr>
+  <tr>
+    <td>Handles user interactions for viewing hosted/joined events and facility creation.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles event fetching and event display in RecyclerView.</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Manages event list switching (hosted events, joined events)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Communicates with other fragments and activity (e.g., FacilityFragment, update_event).</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles facility check and related events.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>notifications</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays the notifications UI</td>
+    <td>NotificationAdapter</td>
+  </tr>
+  <tr>
+    <td>Handles user interaction with the notification bell</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Manages the notification channel</td>
+    <td>NotificationManager</td>
+  </tr>
+  <tr>
+    <td>Sends notifications to the system</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fetches notifications from Firestore</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Displays notifications in a RecyclerView</td>
+    <td>NotificationAdapter</td>
+  </tr>
+</table>
+
+<b>qr_scanner</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays the QR scanner UI.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Initiates QR code scanning.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles the QR code scanning result.</td>
+    <td>QRcodeManager</td>
+  </tr>
+  <tr>
+    <td>Fetches event details based on QRcode</td>
+    <td>EventManager</td>
+  </tr>
+  <tr>
+    <td>Navigates to the event details fragment</td>
+    <td>event_details</td>
+  </tr>
+  <tr>
+    <td>Handles errors during the QR code scan process.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Validates and processes QR code scanning results.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>register</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays the register UI</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Allows the user to select a profile picture</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Validates user input</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Creates and register a new user profile</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Uploads the profile picture</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Navigates after successful registration</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles the result of the image selection</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Manages the interaction with the parent activity</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>update_event</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Fetches event and facility data from Firestore</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saves updated event details to Firestore</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles event-related actions like uploading event pictures</td>
+    <td>EventManager</td>
+  </tr>
+  <tr>
+    <td>Loads event and facility images</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Navigates back to the “my_events” fragment after the update is completed</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Represents the event data and its properties</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Represents the facility data and its properties</td>
+    <td>Facility</td>
+  </tr>
+</table>
+
+<b>user_profile</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Fetches user profile data</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Updates user profile data</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Uploads and deletes profile pictures</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Stores and retrieves profile pictures in Firebase Storage</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Loads the user’s profile picture</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Manages fragment transactions, including navigating back to the homepage and opening the facility page</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Represents user profile data, including name, email, phone number,
