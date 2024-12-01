@@ -174,6 +174,106 @@
   </tr>
 </table>
 
+<b>EventLists</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Keeps eventID.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the number of maximum winners.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the number of maximum entrants.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the permission to enable geolocation.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the waiting list.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the cancelled list.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the chosen list.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the winners’ list.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the location list.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Accesses and edits information through getters and setters.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>EventListsManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Creates an EventLists object from Firestore DocumentSnapshot.</td>
+    <td>EventLists</td>
+  </tr>
+  <tr>
+    <td>Adds an EventLists object to Firestore Storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Updates an EventLists object in Firestore Storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Deletes an EventLists object from Firestore Storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Gets an EventLists object using ID.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Adds a user to the waiting list for an event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Removes a user from the waiting list for an event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Adds a user to the cancelled list of an event and remove them from the chosen list.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>???</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Adds a user to the winners list of an event and remove the user from the list.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Removes a user from the chosen list of an event.</td>
+    <td></td>
+  </tr>
+</table>
+
 
 
 
