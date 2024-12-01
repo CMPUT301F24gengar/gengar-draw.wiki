@@ -11,3 +11,10 @@
 <b>FacilityManager</b>
 
 <table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Verifies existence of a facility using deviceID</td> <td>Facility</td> </tr> <tr> <td>Adds, updates, and deletes facility details in Firestore</td> <td>EventManager</td> </tr> <tr> <td>Manages facility pictures in Firebase Storage</td> <td></td> </tr> </table>
+
+<b>Notification</b>
+
+<table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Keeps track of the title and content of the notification</td> <td></td> </tr> <tr> <td>Keeps the timestamp for when the notification was created</td> <td></td> </tr> <tr> <td>Stores the type of notification (e.g., reminder, event update)</td> <td></td> </tr> <tr> <td>Accesses and edits notification details via getters and setters</td> <td></td> </tr> </table>
+<b>NotificationManager</b>
+
+<table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Creates and stores notifications for users in Firestore</td> <td>UserProfile</td> </tr> <tr> <td>Fetches notifications for a user from Firestore</td> <td>UserProfile</td> </tr> <tr> <td>Deletes notifications for a user in Firestore</td> <td></td> </tr> <tr> <td>Marks a notification as read</td> <td></td> </tr> </table>
