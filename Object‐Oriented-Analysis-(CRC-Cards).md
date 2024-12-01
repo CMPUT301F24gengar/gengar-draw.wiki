@@ -5,7 +5,6 @@
 
 <table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Creates, adds, updates, and fetches UserProfile objects using Firebase Storage</td> <td>UserProfile</td> </tr> <tr> <td>Deletes the profile of a user from Firebase Storage</td> <td>FacilityManager</td> </tr> <tr> <td>Verifies if a user profile exists based on the deviceID</td> <td></td> </tr> </table>
 
-Facility
 <b>Facility</b>
 
 <table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Stores name, latitude, longitude, and description of the facility</td> <td></td> </tr> <tr> <td>Keeps the facility’s picture URL and events</td> <td></td> </tr> <tr> <td>Keeps the facility’s deviceID</td> <td></td> </tr> <tr> <td>Accesses and edits facility details via getters and setters</td> <td></td> </tr> </table>
