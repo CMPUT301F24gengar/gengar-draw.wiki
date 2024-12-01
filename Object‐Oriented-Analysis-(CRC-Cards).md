@@ -261,10 +261,6 @@
     <td></td>
   </tr>
   <tr>
-    <td>???</td>
-    <td></td>
-  </tr>
-  <tr>
     <td>Adds a user to the winners list of an event and remove the user from the list.</td>
     <td></td>
   </tr>
