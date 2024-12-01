@@ -7,3 +7,6 @@
 
 ### Sprint 3 (Oct. 30 - Nov. 5)
 <img width="872" alt="Screenshot 2024-12-01 at 1 48 48 PM" src="https://github.com/user-attachments/assets/7e6e14eb-120f-4eca-8e5a-6baa6d32f94c">
+
+## PROJECT PART 4
+### Sprint 4 (Nov. 6 - Nov. 19)
