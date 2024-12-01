@@ -1281,4 +1281,6 @@
     <td></td>
   </tr>
   <tr>
-    <td>Represents user profile data, including name, email, phone number,
+    <td>Represents user profile data, including name, email, phone number, and profile picture URL</td>
+    <td></td>
+  </tr>
