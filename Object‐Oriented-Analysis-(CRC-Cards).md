@@ -18,3 +18,10 @@
 <b>NotificationManager</b>
 
 <table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Creates and stores notifications for users in Firestore</td> <td>UserProfile</td> </tr> <tr> <td>Fetches notifications for a user from Firestore</td> <td>UserProfile</td> </tr> <tr> <td>Deletes notifications for a user in Firestore</td> <td></td> </tr> <tr> <td>Marks a notification as read</td> <td></td> </tr> </table>
+
+<b>QRcode</b>
+
+<table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Generates a scannable QR code for event registration</td> <td>Event</td> </tr> <tr> <td>Encodes event ID, location, and timestamp into the QR code</td> <td></td> </tr> </table>
+<b>QRcodeManager</b>
+
+<table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Generates QR codes for events</td> <td>Event</td> </tr> <tr> <td>Validates QR codes during event check-in</td> <td>EventListsManager</td> </tr> <tr> <td>Stores and retrieves QR codes for events in Firestore</td> <td></td> </tr> </table>
