@@ -1,3 +1,5 @@
+#User
+
 <b>UserProfile</b>
 <table>
   <tr>
@@ -69,6 +71,8 @@
     <td></td>
   </tr>
 </table>
+
+#Event
 
 <b>Event</b>
 <table>
@@ -174,6 +178,8 @@
   </tr>
 </table>
 
+#EventLists
+
 <b>EventLists</b>
 <table>
   <tr>
@@ -270,6 +276,8 @@
   </tr>
 </table>
 
+#Facility
+
 <b>Facility</b>
 <table>
   <tr>
@@ -354,6 +362,8 @@
   </tr>
 </table>
 
+#QRcode
+
 <b>QRcode</b>
 <table>
   <tr>
@@ -401,6 +411,8 @@
     <td></td>
   </tr>
 </table>
+
+#Notification
 
 <b>Notification</b>
 <table>
@@ -469,6 +481,8 @@
     <td></td>
   </tr>
 </table>
+
+#Adapters
 
 <b>EventAdapter</b>
 <table>
@@ -761,6 +775,8 @@
     <td></td>
   </tr>
 </table>
+
+#Fragments
 
 <b>admin_events</b>
 <table>
