@@ -16,4 +16,4 @@
 <img width="869" alt="Screenshot 2024-12-01 at 1 52 15 PM" src="https://github.com/user-attachments/assets/f524a657-8f17-4bf7-bc96-c64181677dd8">
 
 ### Sprint 6 (Nov. 27 - Dec. 2)
-<img width="874" alt="Screenshot 2024-12-01 at 1 54 35 PM" src="https://github.com/user-attachments/assets/71d83f15-b0f4-4e95-a78e-ee0505da70f7">
+<img width="872" alt="Screenshot 2024-12-01 at 3 06 01 PM" src="https://github.com/user-attachments/assets/4ddf0e70-f049-4f5a-bb09-f5bb0bde15e9">
