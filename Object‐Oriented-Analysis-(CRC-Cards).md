@@ -25,3 +25,10 @@
 <b>QRcodeManager</b>
 
 <table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Generates QR codes for events</td> <td>Event</td> </tr> <tr> <td>Validates QR codes during event check-in</td> <td>EventListsManager</td> </tr> <tr> <td>Stores and retrieves QR codes for events in Firestore</td> <td></td> </tr> </table>
+
+<b>EventLists</b>
+
+<table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Maintains a list of registered entrants for an event</td> <td>Event</td> </tr> <tr> <td>Keeps track of event winners</td> <td></td> </tr> <tr> <td>Updates lists of entrants and winners dynamically</td> <td></td> </tr> </table>
+<b>EventListsManager</b>
+
+<table> <tr> <th>Responsibilities</th> <th>Collaborators</th> </tr> <tr> <td>Creates and updates entrant and winner lists for events</td> <td>Event</td> </tr> <tr> <td>Stores and retrieves these lists in Firestore</td> <td>QRcodeManager</td> </tr> <tr> <td>Validates user check-ins using QR codes</td> <td>QRcode</td> </tr> </table>
