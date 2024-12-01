@@ -406,5 +406,73 @@
   </tr>
 </table>
 
+<b>Notification</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Keeps the notified status of the user for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the title of the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the starting day of the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the starting month of the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the starting time of the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the ID of the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the message of the user for an event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Accesses and edits information through getters and setters.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>NotificationManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Parses and returns a Notification object</td>
+    <td>Notification</td>
+  </tr>
+  <tr>
+    <td>Unparses Notification to its previous form</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Adds a notification to the Firestore storage</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Updates a notification in the Firestore storage</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Removes a notification in the Firestore storage</td>
+    <td></td>
+  </tr>
+</table>
+
 
 
