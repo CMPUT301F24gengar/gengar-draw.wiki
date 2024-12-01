@@ -766,3 +766,278 @@
   </tr>
 </table>
 
+<b>admin_events</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays and manage a list of events for admins.</td>
+    <td>EventManager</td>
+  </tr>
+  <tr>
+    <td>Searches events based on a query input by the admin.</td>
+    <td>EventAdapter</td>
+  </tr>
+  <tr>
+    <td>Handles navigation to the event details screen.</td>
+    <td>event_details</td>
+  </tr>
+  <tr>
+    <td>Fetches event data from Firestore.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Updates the list of events dynamically based on search queries.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles UI interaction, such as button clicks and search bar input.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>admin_facility_profiles</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays the list of facility profiles for admins to browse.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Allows admin to search facilities by name.</td>
+    <td>FacilityAdapter</td>
+  </tr>
+  <tr>
+    <td>Fetches facility data from Firebase Firestore and populates the list.</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Implements search functionality to filter facilities based on user input.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Switches between all facilities and search results using the RecyclerView adapter.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles asynchronous facility data loading using a custom interface.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>admin_images</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays images of user profiles, facilities, and events.</td>
+    <td>UserProfileImageAdapter</td>
+  </tr>
+  <tr>
+    <td>Fetches and displays user profile images by default.</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Switches between displaying user profile images, facility images, and event images.</td>
+    <td>FacilityImageAdapter</td>
+  </tr>
+  <tr>
+    <td>Handles user interactions with buttons to load different categories of images.</td>
+    <td>EventImageAdapter</td>
+  </tr>
+  <tr>
+    <td>Fetches facilities and events data and update the UI with images from these categories.</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Manages the RecyclerView layout depending on the type of images being displayed (grid for images, linear for events).</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Highlights the button of the currently selected category (User profiles, Facilities, Events).</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles Firebase fetch for images from Firestore (user profiles, facilities, events).</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Ensures images are displayed once the data is fully loaded.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>admin_qrcodes</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays a list of QR codes fetched from Firebase</td>
+    <td>EventManager</td>
+  </tr>
+  <tr>
+    <td>Allows admin to search for events by event title</td>
+    <td>QRcodeAdapter</td>
+  </tr>
+  <tr>
+    <td>Updates the displayed QR codes based on search input</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Manages fetching of events from Firebase and passing them to adapter</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Displays the QR codes in a RecyclerView</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles search input to filter QR codes based on event title</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>admin_user_profiles</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays a list of user profiles fetched from Firebase</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Allows admin to search for user profiles by user name</td>
+    <td>UserProfileAdapter</td>
+  </tr>
+  <tr>
+    <td>Updates the displayed user profiles based on search input</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Manages fetching of user profiles from Firebase and passing them to adapter</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Displays the user profiles in a RecyclerView</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles search input to filter user profiles based on name</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>create_event</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Manages the event creation UI</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Collects event data from the UI (title, dates, max winners, etc.)</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Handles user input validation for event creation</td>
+    <td>EventLists</td>
+  </tr>
+  <tr>
+    <td>Opens the facility fragment if the facility does not exist</td>
+    <td>facility_profile</td>
+  </tr>
+  <tr>
+    <td>Opens date and time pickers for event dates</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Displays a selected image as event image</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Creates event and uploads data to Firebase</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles event creation success/failure</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Returns to the home screen or displays an error</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Allows the user to cancel event creation</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>event_details</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Fetches and updates event lists</td>
+    <td>EventListsManager</td>
+  </tr>
+  <tr>
+    <td>Provides details about the event</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Fetches and manages user profiles for event participants</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Handles creating and sending notifications to users</td>
+    <td>NotificationManager</td>
+  </tr>
+  <tr>
+    <td>Accesses user’s current geolocation if required by the event</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Manages and requests location permissions for accessing user’s geolocation</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Generates the QR code for the event using event data</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Displays the generated QR code image</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saves the generated QR code</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Formats event dates for display in a new format</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles navigation to the home fragment when needed</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles user interactions with buttons like joining, leaving, and accepting invites</td>
+    <td></td>
+  </tr
+
