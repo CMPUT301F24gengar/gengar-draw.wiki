@@ -474,5 +474,295 @@
   </tr>
 </table>
 
+<b>EventAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays event details</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Shows or hides delete button</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Shows or hides update button</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles event deletion</td>
+    <td>EventManager</td>
+  </tr>
+  <tr>
+    <td>Fetchs facility details</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Binds event data to views</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Loads event images</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Navigates to event details on click</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Navigates to update event screen on click</td>
+    <td></td>
+  </tr>
+</table>
 
+<b>EventImageAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays event image</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Shows or hides delete button</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles event image deletion</td>
+    <td>EventManager</td>
+  </tr>
+  <tr>
+    <td>Loads event image</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Navigates to event image deletion confirmation</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Removes event image from the list after deletion</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Notifies adapter about item removal</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>FacilityAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays facility profile picture</td>
+    <td>Facility</td>
+  </tr>
+  <tr>
+    <td>Shows or hides delete button</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles facility deletion</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Loads facility profile picture</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Navigates to facility deletion confirmation</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Removes facility from the list after deletion</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Notifies adapter about item removal</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>FacilityImageAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays facility profile picture</td>
+    <td>Facility</td>
+  </tr>
+  <tr>
+    <td>Shows or hides the delete button</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles facility image deletion</td>
+    <td>FacilityManager</td>
+  </tr>
+  <tr>
+    <td>Loads facility profile picture</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Sets default image when no picture is available</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Navigates to facility image deletion confirmation</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Removes facility image from the list after deletion</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Notifies adapter about item removal</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>NotificationAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays notification data</td>
+    <td>Notification</td>
+  </tr>
+  <tr>
+    <td>Displays notification details</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles delete button action</td>
+    <td>NotificationManager</td>
+  </tr>
+  <tr>
+    <td>Deletes notification</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Notifies adapter about item removal after deletion</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Shows or hides delete button based on condition</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>QRcodeAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays event data (title)</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Displays event QR code</td>
+    <td>QRcode</td>
+  </tr>
+  <tr>
+    <td>Handles delete button action</td>
+    <td>QRcodeManager</td>
+  </tr>
+  <tr>
+    <td>Deletes QR code of event</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Notifies adapter about item removal after deletion</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Generates and displays QR code from String</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles UI components</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>UserProfileAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays user profile information</td>
+    <td>UserProfile</td>
+  </tr>
+  <tr>
+    <td>Handles delete button action</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Checks if the current device is the user being deleted</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Deletes user profile if not current device</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Shows or hides delete button based on ‘showDelete’ flag</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Sets default profile initials when no picture exists</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles UI components for user profile</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>UserProfileImageAdapter</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Displays user’s profile picture</td>
+    <td>UserProfile</td>
+  </tr>
+  <tr>
+    <td>Displays default image when no picture exists</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles delete button action for profile pictures</td>
+    <td>UserProfileManager</td>
+  </tr>
+  <tr>
+    <td>Deletes user profile picture upon confirmation</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Shows confirmation dialog before deleting the picture</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Handles error if deletion fails</td>
+    <td></td>
+  </tr>
+</table>
 
