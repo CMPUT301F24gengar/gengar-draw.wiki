@@ -69,3 +69,112 @@
     <td></td>
   </tr>
 </table>
+
+<b>Event</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Keeps the organizer’s ID for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the title of the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the registration open date for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the registration deadline for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the number of maximum winners for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the number of maximum entrants for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the details for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the eventPictureURL for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the permission for geolocation for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the ListReference for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the LocationReference for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the QRcode for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the ID for the event.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Accesses and edits information via getters and setters.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>EventManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Creates an event from a Firestore document.</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Adds an event to Firestore Storage.</td>
+    <td>QRcodeManager, EventListsManager</td>
+  </tr>
+  <tr>
+    <td>Generates a QR code for an event.</td>
+    <td>QRcode</td>
+  </tr>
+  <tr>
+    <td>Gets an event using the ID of the event from the Firestore Storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Uploads an event picture to Firebase Storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Updates an event picture in Firebase Storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Deletes event picture in Firebase Storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Deletes an event using the event’s ID.</td>
+    <td></td>
+  </tr>
+</table>
+
+
+
+
+
