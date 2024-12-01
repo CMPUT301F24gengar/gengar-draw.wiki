@@ -274,6 +274,90 @@
   </tr>
 </table>
 
+<b>Facility</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Stores name of the facility.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the latitude of the facility.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the longitude of the facility.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the location of the facility.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the description of the facility.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the pictureURL of the facility.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the events.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Keeps the deviceID.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Accesses and edits information through the getters and the setters.</td>
+    <td></td>
+  </tr>
+</table>
+
+<b>FacilityManager</b>
+<table>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+  <tr>
+    <td>Verifies the existence of a facility using the deviceID.</td>
+    <td>Facility</td>
+  </tr>
+  <tr>
+    <td>Adds a new facility to Firestore storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Updates the details of a given facility in the Firestore storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Deletes a given facility from the Firestore storage.</td>
+    <td>EventManager</td>
+  </tr>
+  <tr>
+    <td>Gets a specific facility from the Firestore storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Uploads a facility picture to the Firestore storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Updates a facility picture URL in the Firestore storage.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Deletes a facility picture URL from the Firestore storage.</td>
+    <td></td>
+  </tr>
+</table>
+
 
 
 
