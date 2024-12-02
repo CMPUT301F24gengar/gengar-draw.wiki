@@ -1,7 +1,7 @@
 # USER INTERFACE LAYOUT
-![UI2](https://github.com/user-attachments/assets/e615ca03-5a6d-4c8c-acd8-ec87d37dbaa6)
+![Group 1](https://github.com/user-attachments/assets/f73cdae2-12c5-4ef4-8a97-f971c4c7f6e8)
 
 
 
 # STORYBOARD SEQUENCES
-![UI](https://github.com/user-attachments/assets/87ad3221-7568-497f-804d-a308cadedf38)
+![Group 2](https://github.com/user-attachments/assets/6a4c23f9-3051-4aff-bc96-78c33baf86f7)
